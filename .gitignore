@@ -1,0 +1,5 @@
+# 個人情報・権利未確認資料はリポジトリに入れない
+private/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+.DS_Store
